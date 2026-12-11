@@ -3,6 +3,7 @@ import About from './Components/About'
 import Hero from './Components/Hero'
 import Navbar from './Components/Navbar'
 import ScrollTop from './Components/ScrollTop'
+import Skills from './Components/Skills'
 
 function App() {
 
@@ -12,7 +13,8 @@ function App() {
       <ScrollTop/>
       <Navbar />
       <Hero></Hero>
-      <About/>
+      <About />
+      <Skills/>
     </>
   )
 }

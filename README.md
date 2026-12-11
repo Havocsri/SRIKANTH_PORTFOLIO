@@ -10,3 +10,6 @@ The hero section introduces Srikanth as a Full Stack Developer. It includes a br
 
 ## About Me
 The About section introduces me as a MERN Stack Developer passionate about building modern, responsive web applications. It highlights my full-stack development experience, problem-solving mindset, and interest in continuously improving my skills. A link guides visitors to the Projects section.
+
+## Skills
+This section shows my technical and personal skills in two scrolling rows. The rows move in opposite directions and pause when hovered. Skills include HTML, CSS, JavaScript, React, Node.js, MongoDB, Java, SQL, DevOps, and communication.
