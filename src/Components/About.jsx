@@ -1,0 +1,123 @@
+
+import { FiArrowUpRight, FiCode, FiLayers, FiTarget } from "react-icons/fi";
+
+function About() {
+  const highlights = [
+    {
+      icon: <FiCode size={21} />,
+      title: "Development",
+      description: "Building responsive and user-friendly web applications.",
+    },
+    {
+      icon: <FiLayers size={21} />,
+      title: "Full Stack",
+      description: "Working with frontend, backend and database technologies.",
+    },
+    {
+      icon: <FiTarget size={21} />,
+      title: "Problem Solving",
+      description: "Learning, improving and finding practical solutions.",
+    },
+  ];
+
+  return (
+    <section
+      id="about"
+      className="bg-white text-black py-28"
+    >
+      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+
+        {/* Section Heading */}
+        <div className="flex items-center gap-3 mb-16">
+          <span className="w-2 h-2 bg-blue-600 rounded-full"></span>
+
+          <p className="text-xl font-semibold tracking-[3px] uppercase text-gray-500">
+            About Me
+          </p>
+        </div>
+
+        {/* Main Content */}
+        <div className="grid lg:grid-cols-2 gap-16 items-start">
+
+          {/* Left Content */}
+          <div>
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight">
+              Turning ideas into{" "}
+              <span className="text-blue-600">
+                digital
+              </span>{" "}
+              experiences .
+            </h2>
+
+            <div className="w-20 h-1 bg-blue-600 mt-9 mb-8"></div>
+
+            <p className="text-gray-600 text-lg leading-8">
+              I'm a passionate MERN Stack Developer interested in
+              building modern and responsive web applications.
+              I enjoy working across the frontend and backend,
+              creating useful features and turning ideas into
+              functional digital experiences.
+            </p>
+
+            <p className="text-gray-600 text-lg leading-8 mt-5">
+              I continuously explore new technologies, strengthen
+              my development skills and improve my approach to
+              solving real-world problems through code.
+            </p>
+
+            <a
+              href="#projects"
+              className="inline-flex items-center gap-3 mt-9 text-blue-600 font-semibold group"
+            >
+              Explore My Projects
+
+              <FiArrowUpRight
+                size={19}
+                className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+              />
+            </a>
+          </div>
+
+          {/* Right Content */}
+          <div className="lg:pt-3">
+
+            <div className="border-t border-gray-300">
+
+              {highlights.map((item, index) => (
+                <div
+                  key={item.title}
+                  className="flex gap-6 py-8 border-b border-gray-300"
+                >
+
+                  <div className="text-blue-600 mt-1">
+                    {item.icon}
+                  </div>
+
+                  <div>
+                    <p className="text-xs tracking-[2px] text-gray-400 mb-2">
+                      0{index + 1}
+                    </p>
+
+                    <h3 className="text-xl font-semibold mb-2">
+                      {item.title}
+                    </h3>
+
+                    <p className="text-gray-600 leading-7">
+                      {item.description}
+                    </p>
+                  </div>
+
+                </div>
+              ))}
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
+}
+
+export default About;
