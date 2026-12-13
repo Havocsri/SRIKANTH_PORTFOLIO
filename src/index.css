@@ -1,12 +1,6 @@
 @import "tailwindcss";
 
-:root {
-  --bg-primary: #F3F1EB;
-  --text-primary: #191B24;
-  --accent: #435BFF;
-  --accent-hover: #3048E8;
-  --profile-bg: #D9DFFF;
-}
+
 
 html {
   scroll-behavior: smooth;

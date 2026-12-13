@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen overflow-hidden bg-white text-(--text-primary) transition-colors duration-300"
+      className="min-h-screen overflow-hidden bg-white text-black transition-colors duration-300"
     >
       <div className="max-w-7xl mx-auto px-6 pt-28 pb-16">
 
@@ -15,7 +15,7 @@ function Hero() {
         <div className="flex flex-wrap items-center gap-4 mb-12">
 
           <div className="flex items-center gap-3">
-            <span className="w-2 h-2 rounded-full bg-[var(--accent)"></span>
+            <span className="w-2 h-2 rounded-full bg-blue-600"></span>
 
             <p className="text-xs tracking-[3px] font-semibold text-gray-500 uppercase">
               Full Stack Developer
@@ -45,7 +45,7 @@ function Hero() {
             <h1 className="text-6xl sm:text-7xl lg:text-[100px] font-bold leading-[0.95] tracking-[-5px]">
               Building
 
-              <span className="block text-(--accent)">
+              <span className="block text-blue-600">
                 Digital.
               </span>
 
@@ -72,20 +72,20 @@ function Hero() {
 
               <a
                 href="#projects"
-                className="group flex items-center gap-4 bg-(--accent) hover:bg-(--accent-hover) text-white px-7 py-4 rounded-md font-medium transition"
+                className="group flex items-center gap-4 bg-blue-600 hover:bg-blue-800 text-white px-7 py-4 rounded-md font-medium transition hover:translate-y-0.5"
               >
                 Explore My Work
 
                 <FiArrowUpRight
                   size={20}
-                  className="group-hover:translate-x-1 group-hover:-translate-y-1 transition"
+                  // className="group-hover:translate-x-1 group-hover:-translate-y-1 transition"
                 />
               </a>
 
               <a
                 href=""
                 download
-                className="flex items-center gap-3 border border-gray-300 px-7 py-4 rounded-md font-medium hover:border-(--accent) hover:text-(--accent) transition"
+                className="flex items-center gap-3 border border-gray-300 px-7 py-4 rounded-md font-medium hover:border-blue-800 hover:text-blue-800 transition"
               >
                 <FiDownload size={19} />
 
@@ -100,7 +100,7 @@ function Hero() {
           <div className="relative max-w-110 w-full mx-auto lg:ml-auto">
 
             {/* Background Shape */}
-            <div className="absolute -top-6 -right-6 w-full h-full bg-(--profile-bg)"></div>
+            <div className="absolute -top-6 -right-6 w-full h-full bg-blue-300"></div>
 
             {/* Profile Image */}
             <div className="relative h-108 sm:h-132 overflow-hidden bg-gray-200">
@@ -114,7 +114,7 @@ function Hero() {
             </div>
 
             {/* Image Label */}
-            <div className="absolute -bottom-5 -left-5 bg-(--accent) text-white px-6 py-4">
+            <div className="absolute -bottom-5 -left-5 bg-blue-600 text-white px-6 py-4">
 
               <p className="text-xs tracking-[2px] uppercase text-blue-100">
                 My Approach
