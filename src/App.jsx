@@ -1,5 +1,6 @@
 
 import About from './Components/About'
+import Certificates from './Components/Certification'
 import Hero from './Components/Hero'
 import Navbar from './Components/Navbar'
 import Projects from './Components/Project'
@@ -16,7 +17,8 @@ function App() {
       <Hero></Hero>
       <About/>
       <Skills/>
-      <Projects/>
+      <Projects />
+      <Certificates/>
     </>
   )
 }

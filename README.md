@@ -18,3 +18,11 @@ This section shows my technical and personal skills in two scrolling rows. The r
 The Projects section showcases my featured MERN Stack projects in a clean,
 alternating layout. Each project includes a title, category, description,
 technology stack, live preview, and source code and links .
+
+### Certifications Section
+
+- Added a dedicated Certifications section to showcase professional achievements.
+- Displayed certification and internship details using a reusable array-based structure.
+- Added certificate type, title, organization, issuing authority, issue date, and duration.
+- Used React Icons (`FaAward`, `FaExternalLinkAlt`) for visual elements.
+- Added a View Certificate button to open certificates in a new tab.

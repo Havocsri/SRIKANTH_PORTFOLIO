@@ -49,7 +49,7 @@ function Skills() {
         <section
             id="skills"
             className="overflow-hidden bg-white py-24">
-            <div className="mx-auto max-w-6xl px-6">
+            <div className="mx-auto max-w-7xl px-6">
 
                 {/* Heading */}
                 <div className="mb-12 text-center">
