@@ -13,3 +13,8 @@ The About section introduces me as a MERN Stack Developer passionate about build
 
 ## Skills
 This section shows my technical and personal skills in two scrolling rows. The rows move in opposite directions and pause when hovered. Skills include technology icons for HTML, CSS, JavaScript, React, Node.js, MongoDB, Java, SQL, DevOps, and communication.
+
+## Projects
+The Projects section showcases my featured MERN Stack projects in a clean,
+alternating layout. Each project includes a title, category, description,
+technology stack, live preview, and source code and links .

@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen overflow-hidden bg-(--bg-primary) text-(--text-primary) transition-colors duration-300"
+      className="min-h-screen overflow-hidden bg-white text-(--text-primary) transition-colors duration-300"
     >
       <div className="max-w-7xl mx-auto px-6 pt-28 pb-16">
 
