@@ -39,3 +39,10 @@ technology stack, live preview, and source code and links .
 - Added a dedicated Education section to showcase academic qualifications.
 - Added institution names and passing years.
 - Designed a vertical timeline layout with React Icons.
+
+### Contact Section
+- Added a dedicated Contact section to help visitors connect.
+- Added direct email contact using the `mailto` link.
+- Included LinkedIn and GitHub profile links.
+- Used React Icons for contact methods.
+- Used `target="_blank"` to open external profile links in a new tab.

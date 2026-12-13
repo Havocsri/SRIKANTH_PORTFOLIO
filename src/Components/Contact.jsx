@@ -1,0 +1,108 @@
+import { FaEnvelope, FaGithub, FaLinkedin, FaArrowUpRightFromSquare, FaPaperPlane,} from "react-icons/fa6";
+
+function Contact() {
+  const contactLinks = [
+    {
+      title: "Email",
+      value: "your.email@gmail.com",
+      icon: <FaEnvelope />,
+      link: "mailto:havocsri4648@gmail.com",
+    },
+    {
+      title: "LinkedIn",
+      value: "Connect with me",
+      icon: <FaLinkedin />,
+      link: "https://www.linkedin.com/in/sri-kanth-3b178529a/",
+    },
+    {
+      title: "GitHub",
+      value: "Explore my projects",
+      icon: <FaGithub />,
+      link: "https://github.com/Havocsri",
+    },
+  ];
+
+  return (
+    <section id="contact" className="bg-white py-14">
+      <div className="mx-auto max-w-7xl px-5">
+
+        {/* Heading */}
+        <div className="mb-16 text-center">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600">
+            Get In Touch
+          </p>
+
+          <h2 className="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
+            Let's Connect
+          </h2>
+
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-500">
+            I'm always open to discussing new opportunities,
+            interesting projects, and collaborations.
+            Feel free to reach out!
+          </p>
+        </div>
+
+        {/* Contact Content */}
+        <div className="mx-auto max-w-6xl">
+
+          {/* Main Card */}
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-10">
+
+            <div className="mb-8">
+              <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-indigo-100 text-2xl text-indigo-600">
+                <FaPaperPlane />
+              </div>
+
+              <h3 className="text-xl font-bold text-slate-900">
+                Have a project in mind ?
+              </h3>
+
+              <p className="mt-2 text-sm leading-6 text-slate-500">
+                Let's work together and create something meaningful.
+              </p>
+            </div>
+
+            {/* Contact Links */}
+            <div className="grid gap-4 sm:grid-cols-3">
+              {contactLinks.map((item) => (
+                <a
+                  key={item.title}
+                  href={item.link}
+                  target={item.title === "Email" ? undefined : "_blank"}
+                  rel="noreferrer"
+                  className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-md"
+                >
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-lg text-indigo-600 transition-colors duration-300 group-hover:bg-indigo-600 group-hover:text-white">
+                    {item.icon}
+                  </div>
+
+                  <div className="min-w-0 flex-1">
+                    <h4 className="text-sm font-semibold text-slate-900">
+                      {item.title}
+                    </h4>
+
+                    <p className="mt-1 truncate text-xs text-slate-500">
+                      {item.value}
+                    </p>
+                  </div>
+
+                  <FaArrowUpRightFromSquare className="shrink-0 text-xs text-slate-400 transition-colors group-hover:text-indigo-600" />
+                </a>
+              ))}
+            </div>
+
+          </div>
+
+          {/* Bottom Text */}
+          <p className="mt-10 text-center text-sm text-slate-500">
+            Looking forward to hearing from you !
+          </p>
+
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Contact;
