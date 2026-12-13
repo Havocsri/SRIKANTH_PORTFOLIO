@@ -77,9 +77,7 @@ function Hero() {
                 Explore My Work
 
                 <FiArrowUpRight
-                  size={20}
-                  // className="group-hover:translate-x-1 group-hover:-translate-y-1 transition"
-                />
+                  size={20} />
               </a>
 
               <a

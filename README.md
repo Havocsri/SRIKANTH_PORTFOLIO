@@ -46,3 +46,8 @@ technology stack, live preview, and source code and links .
 - Included LinkedIn and GitHub profile links.
 - Used React Icons for contact methods.
 - Used `target="_blank"` to open external profile links in a new tab.
+
+## Footer
+
+- The Footer section provides quick social and contact links for GitHub, LinkedIn, and email. 
+- It includes a back-to-top button, the dynamic copyright year, and a React and Tailwind CSS credit.
