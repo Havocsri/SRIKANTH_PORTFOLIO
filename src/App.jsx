@@ -1,6 +1,7 @@
 
 import About from './Components/About'
 import Certificates from './Components/Certification'
+import Education from './Components/Education'
 import GitHubActivity from './Components/GitHubActivity'
 import Hero from './Components/Hero'
 import Navbar from './Components/Navbar'
@@ -20,7 +21,8 @@ function App() {
       <Skills/>
       <Projects />
       <Certificates />
-      <GitHubActivity/>
+      <GitHubActivity />
+      <Education/>
     </>
   )
 }
