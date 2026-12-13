@@ -48,20 +48,20 @@ function Skills() {
     return (
         <section
             id="skills"
-            className="overflow-hidden bg-white py-10">
+            className="overflow-hidden bg-white py-10 transition-colors duration-300 dark:bg-black">
             <div className="mx-auto max-w-7xl px-6">
 
                 {/* Heading */}
                 <div className="mb-12 text-center">
-                    <p className="mb-3 text-sm font-semibold uppercase tracking-[3px] text-blue-600">
+                    <p className="mb-3 text-sm font-semibold uppercase tracking-[3px] text-blue-600 dark:text-indigo-400">
                         What I Work With
                     </p>
 
-                    <h2 className="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
+                    <h2 className="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl dark:text-zinc-100">
                         Skills & Technologies
                     </h2>
 
-                    <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-500">
+                    <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-500 dark:text-zinc-400">
                         Technologies and tools I use to build modern web applications.
                     </p>
                 </div>
@@ -75,7 +75,7 @@ function Skills() {
                             {[...skillsRowOne, ...skillsRowOne].map((skill, index) => (
                                 <span
                                     key={`${skill}-${index}`}
-                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-blue-400 hover:text-blue-600">
+                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-indigo-500/40 dark:hover:bg-zinc-800 dark:hover:text-indigo-400">
                                     <img src={skillIcons[skill]} alt="" className="mr-2 h-6 w-6 object-contain" />
                                     {skill}
                                 </span>
@@ -89,7 +89,7 @@ function Skills() {
                             {[...skillsRowTwo, ...skillsRowTwo].map((skill, index) => (
                                 <span
                                     key={`${skill}-${index}`}
-                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-blue-400 hover:text-blue-600">
+                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-indigo-500/40 dark:hover:bg-zinc-800 dark:hover:text-indigo-400">
                                     <img src={skillIcons[skill]} alt="" className="mr-2 h-6 w-6 object-contain" />
                                     {skill}
                                 </span>
