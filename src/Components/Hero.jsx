@@ -1,13 +1,13 @@
-import {FiArrowUpRight,FiDownload,} from "react-icons/fi";
-import { FaReact, FaNodeJs,} from "react-icons/fa";
-import { SiExpress, SiMongodb, SiTailwindcss,} from "react-icons/si";
+import { FiArrowUpRight, FiDownload, } from "react-icons/fi";
+import { FaReact, FaNodeJs, } from "react-icons/fa";
+import { SiExpress, SiMongodb, SiTailwindcss, } from "react-icons/si";
 import profile from "../assets/profile.png";
 
 function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen overflow-hidden bg-white text-black transition-colors duration-300"
+      className="min-h-screen overflow-hidden bg-white text-black transition-colors duration-300 dark:bg-black dark:text-white"
     >
       <div className="max-w-7xl mx-auto px-6 pt-28 pb-16">
 
@@ -15,18 +15,18 @@ function Hero() {
         <div className="flex flex-wrap items-center gap-4 mb-12">
 
           <div className="flex items-center gap-3">
-            <span className="w-2 h-2 rounded-full bg-blue-600"></span>
+            <span className="w-2 h-2 rounded-full bg-blue-600 dark:bg-indigo-400"></span>
 
-            <p className="text-xs tracking-[3px] font-semibold text-gray-500 uppercase">
+            <p className="text-xs tracking-[3px] font-semibold text-gray-500 uppercase dark:text-zinc-400">
               Full Stack Developer
             </p>
           </div>
 
-          <span className="text-gray-400 text-xs">/</span>
+          <span className="text-gray-400 text-xs dark:text-zinc-700">/</span>
 
           {/* Opportunity Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 text-blue-600 text-sm">
-            <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-blue-100 bg-blue-50 text-blue-600 text-sm dark:border-zinc-800 dark:bg-zinc-900 dark:text-indigo-400">
+            <span className="w-2 h-2 bg-green-500 rounded-full "></span>
             Available for Opportunities
           </div>
 
@@ -38,14 +38,14 @@ function Hero() {
           {/* Left Content */}
           <div className="relative z-10">
 
-            <p className="text-lg text-gray-500 mb-5">
+            <p className="text-lg text-gray-500 mb-5 dark:text-zinc-400">
               Hello, I'm Srikanth
             </p>
 
             <h1 className="text-6xl sm:text-7xl lg:text-[100px] font-bold leading-[0.95] tracking-[-5px]">
               Building
 
-              <span className="block text-blue-600">
+              <span className="block text-blue-600 dark:text-indigo-400">
                 Digital.
               </span>
 
@@ -54,13 +54,13 @@ function Hero() {
               </span>
             </h1>
 
-            <div className="w-20 h-1 bg-accent mt-9"></div>
+            <div className="w-20 h-1 bg-blue-600 mt-9 dark:bg-indigo-500"></div>
 
             <h2 className="text-2xl font-semibold mt-7">
               MERN Stack Developer
             </h2>
 
-            <p className="max-w-lg text-gray-600 leading-8 mt-4 text-base sm:text-lg">
+            <p className="max-w-lg text-gray-600 leading-8 mt-4 text-base sm:text-lg dark:text-zinc-400">
               I build responsive web applications using modern
               technologies. From interactive React interfaces
               to backend APIs and database integration, I enjoy
@@ -72,7 +72,7 @@ function Hero() {
 
               <a
                 href="#projects"
-                className="group flex items-center gap-4 bg-blue-600 hover:bg-blue-800 text-white px-7 py-4 rounded-md font-medium transition hover:translate-y-0.5"
+                className="group flex items-center gap-4 bg-blue-600 hover:bg-blue-800 text-white px-7 py-4 rounded-md font-medium transition hover:translate-y-0.5 dark:bg-indigo-500 dark:hover:bg-indigo-600"
               >
                 Explore My Work
 
@@ -83,7 +83,7 @@ function Hero() {
               <a
                 href=""
                 download
-                className="flex items-center gap-3 border border-gray-300 px-7 py-4 rounded-md font-medium hover:border-blue-800 hover:text-blue-800 transition"
+                className="flex items-center gap-3 border border-gray-300 px-7 py-4 rounded-md font-medium hover:border-blue-800 hover:text-blue-800 transition dark:border-zinc-800 dark:text-zinc-100 dark:hover:border-indigo-400 dark:hover:text-indigo-400"
               >
                 <FiDownload size={19} />
 
@@ -98,10 +98,10 @@ function Hero() {
           <div className="relative max-w-110 w-full mx-auto lg:ml-auto">
 
             {/* Background Shape */}
-            <div className="absolute -top-6 -right-6 w-full h-full bg-blue-300"></div>
+            <div className="absolute -top-6 -right-6 w-full h-full bg-blue-300 dark:bg-zinc-900"></div>
 
             {/* Profile Image */}
-            <div className="relative h-108 sm:h-132 overflow-hidden bg-gray-200">
+            <div className="relative h-108 sm:h-132 overflow-hidden border border-transparent bg-gray-200 dark:border-zinc-800 dark:bg-zinc-900">
 
               <img
                 src={profile}
@@ -112,7 +112,7 @@ function Hero() {
             </div>
 
             {/* Image Label */}
-            <div className="absolute -bottom-5 -left-5 bg-blue-600 text-white px-6 py-4">
+            <div className="absolute -bottom-5 -left-5 bg-blue-600 text-white px-6 py-4 dark:bg-indigo-500 dark:text-white">
 
               <p className="text-xs tracking-[2px] uppercase text-blue-100">
                 My Approach
@@ -126,7 +126,7 @@ function Hero() {
 
             {/* Side Decoration */}
             <div className="absolute -right-8 top-12 hidden sm:block">
-              <p className="text-xs tracking-[4px] uppercase text-gray-400 [writing-mode:vertical-rl]">
+              <p className="text-xs tracking-[4px] uppercase text-gray-400 [writing-mode:vertical-rl] dark:text-zinc-600">
                 Creative Developer
               </p>
             </div>
@@ -136,9 +136,9 @@ function Hero() {
         </div>
 
         {/* Technology Stack */}
-        <div className="mt-24 pt-7 border-t  border-gray-300">
+        <div className="mt-24 pt-7 border-t border-gray-300 dark:border-zinc-800">
 
-          <p className="text-xs tracking-[3px] flex justify-center items-center uppercase text-gray-500 mb-7">
+          <p className="text-xs tracking-[3px] flex justify-center items-center uppercase text-gray-500 mb-7 dark:text-zinc-400">
             Technologies I Work With
           </p>
 
@@ -162,7 +162,7 @@ function Hero() {
 
             {/* Express */}
             <div className="flex items-center gap-2">
-              <SiExpress size={23} className="text-gray-800" />
+              <SiExpress size={23} className="text-gray-800 dark:text-zinc-200" />
               <span className="text-sm font-semibold">
                 Express.js
               </span>
