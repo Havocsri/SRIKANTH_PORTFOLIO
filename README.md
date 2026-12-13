@@ -51,3 +51,21 @@ technology stack, live preview, and source code and links .
 
 - The Footer section provides quick social and contact links for GitHub, LinkedIn, and email. 
 - It includes a back-to-top button, the dynamic copyright year, and a React and Tailwind CSS credit.
+
+## Dark Mode
+
+The portfolio includes a dark mode toggle using Tailwind CSS and React state. The selected theme is saved in `localStorage`, applied to the HTML document, and restored on page reload.
+
+
+### Color Palette
+- Background: `bg-white` / `dark:bg-black`
+- Section surfaces: `dark:bg-zinc-900`
+- Borders: `dark:border-zinc-800`
+- Primary text: `text-slate-950` / `dark:text-zinc-100`
+- Secondary text: `dark:text-zinc-400`
+- Accent: `dark:text-indigo-400`
+- Buttons: `dark:bg-indigo-500`
+- Hover: `dark:bg-indigo-600`
+
+### Components
+Dark mode styling is applied across Navbar, Hero, About, Skills, Projects, Certifications, and Footer.
