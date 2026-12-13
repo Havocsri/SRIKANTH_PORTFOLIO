@@ -61,7 +61,7 @@ function Certificates() {
           {certificates.map((certificate) => (
             <div
               key={certificate.id}
-              className="group flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-lg dark:border-slate-800 dark:bg-zinc-900 dark:hover:-translate-y-2 dark:hover:border-indigo-500/30 dark:hover:shadow-2xl dark:hover:shadow-indigo-950/40"
+              className="group flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:hover:-translate-y-2 dark:hover:border-indigo-500/30 dark:hover:shadow-2xl dark:hover:shadow-indigo-950/40"
             >
 
               {/* Award Icon */}
