@@ -34,3 +34,8 @@ technology stack, live preview, and source code and links .
 - Displayed public repository count and GitHub username.
 - Added a GitHub contribution graph with a custom color.
 - Included a View GitHub Profile button for direct profile access.
+
+### Education Section
+- Added a dedicated Education section to showcase academic qualifications.
+- Added institution names and passing years.
+- Designed a vertical timeline layout with React Icons.
