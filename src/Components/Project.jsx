@@ -33,7 +33,7 @@ const projects = [
 
 function Projects() {
     return (
-        <section id="projects" className="bg-white py-24 md:py-28">
+        <section id="projects" className="bg-white py-10 md:py-10">
             <div className="mx-auto max-w-7xl px-6">
 
                 {/* Section Heading */}
@@ -45,7 +45,7 @@ function Projects() {
                         <span className="h-px w-8 bg-indigo-600"></span>
                     </p>
 
-                    <h2 className="text-4xl font-bold tracking-tight text-slate-900 md:text-5xl">
+                    <h2 className="text-4xl font-bold tracking-[3px] text-slate-900 md:text-5xl">
                         Projects
                     </h2>
 

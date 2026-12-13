@@ -28,12 +28,12 @@ function About() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
 
         {/* Section Heading */}
-        <div className="flex items-center gap-3 mb-16">
-          <span className="w-2 h-2 bg-blue-600 rounded-full"></span>
+        <div className="flex justify-center items-center gap-3 mb-16">
+           <span className="h-px w-8 bg-indigo-600"></span>
 
-          <p className="text-xl font-semibold tracking-[3px] uppercase text-gray-500">
+          <p className="md:text-4xl text-xl font-bold tracking-[3px] uppercase text-black">
             About Me
-          </p>
+          </p> <span className="h-px w-8 bg-indigo-600"></span>
         </div>
 
         {/* Main Content */}

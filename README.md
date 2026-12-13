@@ -26,3 +26,11 @@ technology stack, live preview, and source code and links .
 - Added certificate type, title, organization, issuing authority, issue date, and duration.
 - Used React Icons (`FaAward`, `FaExternalLinkAlt`) for visual elements.
 - Added a View Certificate button to open certificates in a new tab.
+
+### GitHub Activity Section
+
+- Added a dedicated GitHub Activity section to showcase GitHub contributions.
+- Integrated GitHub profile details using the GitHub REST API.
+- Displayed public repository count and GitHub username.
+- Added a GitHub contribution graph with a custom color.
+- Included a View GitHub Profile button for direct profile access.

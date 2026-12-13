@@ -48,7 +48,7 @@ function Skills() {
     return (
         <section
             id="skills"
-            className="overflow-hidden bg-white py-24">
+            className="overflow-hidden bg-white py-10">
             <div className="mx-auto max-w-7xl px-6">
 
                 {/* Heading */}
