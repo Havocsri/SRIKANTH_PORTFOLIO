@@ -1,4 +1,46 @@
 
+import aiIcon from "../assets/ai.png";
+import communicationIcon from "../assets/communication.png";
+import cssIcon from "../assets/css.png";
+import devopsIcon from "../assets/devops.png";
+import expressIcon from "../assets/express.png";
+import gitIcon from "../assets/git.png";
+import githubIcon from "../assets/github.png";
+import htmlIcon from "../assets/html.png";
+import javaIcon from "../assets/java.png";
+import javascriptIcon from "../assets/js.png";
+import mongodbIcon from "../assets/mongodb.png";
+import nodeIcon from "../assets/node.png";
+import problemSolvingIcon from "../assets/problemsolving.png";
+import reactIcon from "../assets/react.png";
+import responsiveIcon from "../assets/responsive.png";
+import restApiIcon from "../assets/restAPI.png";
+import sqlIcon from "../assets/sql.png";
+import tailwindIcon from "../assets/tailwind.png";
+import teamworkIcon from "../assets/teamwork.png";
+
+const skillIcons = {
+    HTML5: htmlIcon,
+    CSS3: cssIcon,
+    JavaScript: javascriptIcon,
+    React: reactIcon,
+    "Tailwind CSS": tailwindIcon,
+    "Node.js": nodeIcon,
+    MongoDB: mongodbIcon,
+    "Express.js": expressIcon,
+    Java: javaIcon,
+    SQL: sqlIcon,
+    AI: aiIcon,
+    DevOps: devopsIcon,
+    Git: gitIcon,
+    GitHub: githubIcon,
+    "Responsive Design": responsiveIcon,
+    "REST API": restApiIcon,
+    "Problem Solving": problemSolvingIcon,
+    Communication: communicationIcon,
+    Teamwork: teamworkIcon,
+};
+
 const skillsRowOne = ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS", "Node.js", "MongoDB", "Express.js", "Java", "SQL"];
 const skillsRowTwo = ["AI", "DevOps", "Git", "GitHub", "Responsive Design", "REST API", "Problem Solving", "Communication", "Teamwork"];
 
@@ -33,7 +75,8 @@ function Skills() {
                             {[...skillsRowOne, ...skillsRowOne].map((skill, index) => (
                                 <span
                                     key={`${skill}-${index}`}
-                                    className="whitespace-nowrap rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-blue-400 hover:text-blue-600">
+                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-blue-400 hover:text-blue-600">
+                                    <img src={skillIcons[skill]} alt="" className="mr-2 h-6 w-6 object-contain" />
                                     {skill}
                                 </span>
                             ))}
@@ -46,7 +89,8 @@ function Skills() {
                             {[...skillsRowTwo, ...skillsRowTwo].map((skill, index) => (
                                 <span
                                     key={`${skill}-${index}`}
-                                    className="whitespace-nowrap rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-blue-400 hover:text-blue-600" >
+                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-blue-400 hover:text-blue-600">
+                                    <img src={skillIcons[skill]} alt="" className="mr-2 h-6 w-6 object-contain" />
                                     {skill}
                                 </span>
                             ))}
