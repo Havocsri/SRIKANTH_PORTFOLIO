@@ -54,7 +54,7 @@ function Navbar() {
                         <a
                             key={link.name}
                             href={link.href}
-                            className="text-sm font-medium text-slate-600 transition-colors duration-200 hover:text-indigo-600 dark:text-zinc-300 dark:hover:text-indigo-400"
+                            className="relative text-sm font-medium text-slate-600 transition-colors duration-200 hover:text-indigo-600 after:absolute after:-bottom-2 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-indigo-600 after:content-[''] after:transition-transform after:duration-300 hover:after:scale-x-100 dark:text-zinc-300 dark:after:bg-indigo-400 dark:hover:text-indigo-400"
                         >
                             {link.name}
                         </a>
@@ -102,7 +102,7 @@ function Navbar() {
                                 href={link.href}
                                 download={link.download || undefined}
                                 onClick={handleLinkClick}
-                                className="text-sm font-medium text-slate-600 transition-colors hover:text-indigo-600 dark:text-zinc-300 dark:hover:text-indigo-400"
+                                className="relative text-sm font-medium text-slate-600 transition-colors hover:text-indigo-600 after:absolute after:-bottom-1 after:left-3 after:h-px after:w-[calc(100%-1.5rem)] after:origin-left after:scale-x-0 after:bg-indigo-600 after:content-[''] after:transition-transform after:duration-300 hover:after:scale-x-100 dark:text-zinc-300 dark:after:bg-indigo-400 dark:hover:text-indigo-400"
                             >
                                 {link.name}
                             </a>
