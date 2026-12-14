@@ -82,7 +82,7 @@ function Contact() {
                       {item.title}
                     </h4>
 
-                    <p className="mt-1 text-xs text-slate-500 dark:text-zinc-400">
+                    <p className="mt-1 text-xs truncate text-slate-500 dark:text-zinc-400">
                       {item.value}
                     </p>
                   </div>
