@@ -133,9 +133,7 @@ function Certificates() {
 
                 {/* View Certificate */}
                 <a
-                  href={certificate.image}
-                  target="_blank"
-                  rel="noreferrer"
+                  href={certificate.image}               
                   className="mt-5 inline-flex w-fit items-center gap-2 rounded-lg bg-black px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-sky-700 hover:shadow-lg dark:bg-sky-600 dark:hover:bg-sky-500"
                 >
                   View Certificate

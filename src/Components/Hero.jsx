@@ -2,6 +2,7 @@ import { FiArrowUpRight, FiDownload, } from "react-icons/fi";
 import { FaReact, FaNodeJs, } from "react-icons/fa";
 import { SiExpress, SiMongodb, SiTailwindcss, } from "react-icons/si";
 import profile from "../assets/profile.png";
+import resume from '../assets/resume.jpeg';
 
 function Hero() {
   return (
@@ -81,13 +82,12 @@ function Hero() {
               </a>
 
               <a
-                href=""
-                download
+                href={resume}
                 className="flex items-center gap-3 border border-gray-300 px-7 py-4 rounded-md font-medium hover:border-blue-800 hover:text-blue-800 transition dark:border-zinc-800 dark:text-zinc-100 dark:hover:border-indigo-400 dark:hover:text-indigo-400"
               >
                 <FiDownload size={19} />
 
-                Download Resume
+                View Resume
               </a>
 
             </div>

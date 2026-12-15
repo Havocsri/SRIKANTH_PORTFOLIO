@@ -45,7 +45,6 @@ technology stack, live preview, and source code and links .
 - Added direct email contact using the `mailto` link.
 - Included LinkedIn and GitHub profile links.
 - Used React Icons for contact methods.
-- Used `target="_blank"` to open external profile links in a new tab.
 
 ## Footer
 
