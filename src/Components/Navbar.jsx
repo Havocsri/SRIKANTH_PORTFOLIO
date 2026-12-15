@@ -16,7 +16,7 @@ function Navbar() {
         { name: "Projects", href: "#projects" },
         { name: "Education", href: "#education" },
         { name: "Contact", href: "#contact" },
-        { name: "Resume", href: "", download: true },
+        { name: "Github", href: "#github" },
     ];
 
     // Apply dark mode to the entire website.

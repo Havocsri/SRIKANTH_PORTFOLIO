@@ -25,7 +25,7 @@ function GitHubActivity() {
   }, []);
 
   return (
-    <section className="bg-slate-50 py-6 transition-colors duration-300 dark:bg-black">
+    <section id="github" className="bg-slate-50 py-6 transition-colors duration-300 dark:bg-black">
       <div className="mx-auto max-w-7xl px-6">
 
         {/* Section Heading */}
