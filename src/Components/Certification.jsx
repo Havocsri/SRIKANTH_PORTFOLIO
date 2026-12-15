@@ -2,7 +2,7 @@ import { FaAward, FaExternalLinkAlt } from "react-icons/fa";
 
 import guvi from "../assets/guvi.jpeg";
 import intern from "../assets/intern.pdf";
-
+import cisco from '../assets/js.pdf';
 const certificates = [
   {
     id: 1,
@@ -26,13 +26,23 @@ const certificates = [
     image: intern,
     skills: ["Web Development"],
   },
-
-  // Add future certificates here
+{
+    id: 3,
+    type: "CERTIFICATION",
+    title: "JavaScript Essentials 1",
+    organization: "Cisco Networking Academy",
+    issuedBy: "Networking Academy",
+    date: "October 16, 2026",
+    //duration: "40 Hours",
+    image: cisco,
+    skills: ["JavaScript"],
+},
+ 
 ];
 
 function Certificates() {
   return (
-    <section id="certificates" className="bg-white py-24 transition-colors duration-300 dark:bg-black">
+    <section id="certificates" className="bg-slate-50 py-24 transition-colors duration-300 dark:bg-black">
       <div className="mx-auto max-w-7xl px-6">
 
         {/* Section Heading */}
@@ -61,18 +71,18 @@ function Certificates() {
           {certificates.map((certificate) => (
             <div
               key={certificate.id}
-              className="group flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:hover:-translate-y-2 dark:hover:border-indigo-500/30 dark:hover:shadow-2xl dark:hover:shadow-indigo-950/40"
+              className="group flex h-full flex-col rounded-xl border border-sky-100 bg-sky-50 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:hover:-translate-y-2 dark:hover:border-sky-500"
             >
 
               {/* Award Icon */}
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600 transition-all duration-300 group-hover:bg-indigo-600 group-hover:text-white dark:bg-indigo-500/15 dark:text-indigo-400 dark:ring-1 dark:ring-inset dark:ring-indigo-400/10 dark:group-hover:bg-indigo-500 dark:group-hover:text-white">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-sky-200 bg-sky-50 text-sky-600 transition-all duration-300 group-hover:bg-sky-600 group-hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-sky-400 dark:group-hover:bg-sky-600 dark:group-hover:text-white">
                 <FaAward size={23} />
               </div>
 
               {/* Certificate Details */}
               <div className="flex flex-1 flex-col">
 
-                <p className="mt-5 text-xs font-semibold tracking-wider text-indigo-600 dark:text-indigo-400">
+                <p className="mt-5 text-xs font-semibold tracking-wider text-sky-600 dark:text-sky-400">
                   {certificate.type}
                 </p>
 
@@ -98,12 +108,14 @@ function Certificates() {
                     {certificate.date}
                   </p>
 
+                  {certificate.duration && (
                   <p className="text-sm text-slate-500 dark:text-zinc-400">
                     <span className="font-medium text-slate-700 dark:text-zinc-300">
                       Duration:
                     </span>{" "}
                     {certificate.duration}
-                  </p>
+                    </p>
+                  )}
 
                 </div>
 
@@ -112,7 +124,7 @@ function Certificates() {
                   {certificate.skills.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border dark:border-slate-800 dark:bg-slate-950 dark:text-zinc-300"
+                      className="rounded-md border border-stone-300 bg-stone-100 px-3 py-1.5 text-xs font-medium text-stone-700 dark:border-slate-800 dark:bg-slate-950 dark:text-zinc-300"
                     >
                       {skill}
                     </span>
@@ -124,7 +136,7 @@ function Certificates() {
                   href={certificate.image}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-5 inline-flex w-fit items-center gap-2 rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-indigo-600 hover:shadow-lg dark:bg-indigo-500 dark:shadow-md dark:shadow-indigo-500/50 dark:hover:bg-indigo-400 dark:hover:shadow-indigo-400/50"
+                  className="mt-5 inline-flex w-fit items-center gap-2 rounded-lg bg-black px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-sky-700 hover:shadow-lg dark:bg-sky-600 dark:hover:bg-sky-500"
                 >
                   View Certificate
                   <FaExternalLinkAlt size={11} />

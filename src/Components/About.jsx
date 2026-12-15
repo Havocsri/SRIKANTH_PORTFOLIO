@@ -23,7 +23,7 @@ function About() {
   return (
     <section
       id="about"
-      className="bg-white py-28 text-slate-950 transition-colors duration-300 dark:bg-black dark:text-zinc-100"
+      className="bg-slate-50 py-28 text-slate-950 transition-colors duration-300 dark:bg-black dark:text-zinc-100"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
 

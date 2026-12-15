@@ -48,7 +48,7 @@ function Skills() {
     return (
         <section
             id="skills"
-            className="overflow-hidden bg-white py-10 transition-colors duration-300 dark:bg-black">
+            className="overflow-hidden bg-slate-50 py-10 transition-colors duration-300 dark:bg-black">
             <div className="mx-auto max-w-7xl px-6">
 
                 {/* Heading */}
@@ -75,7 +75,7 @@ function Skills() {
                             {[...skillsRowOne, ...skillsRowOne].map((skill, index) => (
                                 <span
                                     key={`${skill}-${index}`}
-                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-indigo-500/40 dark:hover:bg-zinc-800 dark:hover:text-indigo-400">
+                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-sky-100 bg-sky-50 px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-sky-300 hover:bg-sky-100 hover:text-sky-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-sky-500 dark:hover:bg-slate-800 dark:hover:text-sky-400">
                                     <img src={skillIcons[skill]} alt="" className="mr-2 h-6 w-6 object-contain" />
                                     {skill}
                                 </span>
@@ -89,7 +89,7 @@ function Skills() {
                             {[...skillsRowTwo, ...skillsRowTwo].map((skill, index) => (
                                 <span
                                     key={`${skill}-${index}`}
-                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-indigo-500/40 dark:hover:bg-zinc-800 dark:hover:text-indigo-400">
+                                    className="inline-flex items-center whitespace-nowrap rounded-full border border-sky-100 bg-sky-50 px-5 py-3 text-sm font-medium text-slate-700 shadow-sm transition-colors duration-300 hover:border-sky-300 hover:bg-sky-100 hover:text-sky-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-sky-500 dark:hover:bg-slate-800 dark:hover:text-sky-400">
                                     <img src={skillIcons[skill]} alt="" className="mr-2 h-6 w-6 object-contain" />
                                     {skill}
                                 </span>

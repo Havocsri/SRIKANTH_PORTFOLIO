@@ -23,12 +23,12 @@ function Contact() {
   ];
 
   return (
-    <section id="contact" className="bg-white py-14 transition-colors duration-300 dark:bg-black">
+    <section id="contact" className="bg-slate-50 py-14 transition-colors duration-300 dark:bg-black">
       <div className="mx-auto max-w-7xl px-5">
 
         {/* Heading */}
         <div className="mb-16 text-center">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-600 dark:text-sky-400">
             Get In Touch
           </p>
 
@@ -47,10 +47,10 @@ function Contact() {
         <div className="mx-auto max-w-6xl">
 
           {/* Main Card */}
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 transition-colors duration-300 sm:p-10 dark:border-slate-800 dark:bg-slate-900">
+          <div className="rounded-2xl border border-sky-100 bg-sky-50 p-6 shadow-sm transition-colors duration-300 sm:p-10 dark:border-slate-800 dark:bg-slate-900">
 
             <div className="mb-8">
-              <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-indigo-100 text-2xl text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400 ">
+              <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl border border-sky-200 bg-white text-2xl text-sky-600 dark:border-slate-700 dark:bg-slate-800 dark:text-sky-400">
                 <FaPaperPlane />
               </div>
 
@@ -71,9 +71,9 @@ function Contact() {
                   href={item.link}
                   target={item.title === "Email" ? undefined : "_blank"}
                   rel="noreferrer"
-                  className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-950/80 dark:hover:border-indigo-500/40 dark:hover:shadow-indigo-950/40"
+                  className="group flex items-center gap-3 rounded-xl border border-sky-200 bg-sky-50 p-4 transition-all duration-300 hover:-translate-y-1 hover:border-sky-600 hover:shadow-md dark:border-slate-800 dark:bg-slate-950 dark:hover:border-sky-500"
                 >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-lg text-indigo-600 transition-colors duration-300 group-hover:bg-indigo-600 group-hover:text-white dark:bg-slate-900 dark:text-indigo-400 dark:group-hover:bg-indigo-500">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-sky-200 bg-sky-50 text-lg text-sky-600 transition-colors duration-300 group-hover:bg-sky-600 group-hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-sky-400 dark:group-hover:bg-sky-600 dark:group-hover:text-white">
                     {item.icon}
                   </div>
 
@@ -82,12 +82,12 @@ function Contact() {
                       {item.title}
                     </h4>
 
-                    <p className="mt-1 text-xs truncate text-slate-500 dark:text-zinc-400">
+                    <p className="mt-1 text-xs truncate  text-slate-500 dark:text-zinc-400">
                       {item.value}
                     </p>
                   </div>
 
-                  <FaArrowUpRightFromSquare className="shrink-0 text-xs text-slate-400 transition-colors group-hover:text-indigo-600 dark:text-zinc-600 dark:group-hover:text-indigo-400" />
+                  <FaArrowUpRightFromSquare className="shrink-0 text-xs text-slate-400 transition-colors group-hover:text-sky-600 dark:text-zinc-600 dark:group-hover:text-sky-400" />
                 </a>
               ))}
             </div>

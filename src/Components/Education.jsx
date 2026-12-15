@@ -26,7 +26,7 @@ const education = [
 
 function Education() {
     return (
-        <section id="education" className="bg-white py-20 transition-colors duration-300 dark:bg-black">
+        <section id="education" className="bg-slate-50 py-20 transition-colors duration-300 dark:bg-black">
             <div className="mx-auto max-w-7xl px-5">
 
                 {/* Heading */}
@@ -55,12 +55,12 @@ function Education() {
                             )}
 
                             {/* Icon */}
-                            <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-xl text-indigo-600 dark:border-indigo-500/20 dark:bg-indigo-500/15 dark:text-indigo-400">
+                            <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-sky-200 bg-sky-50 text-xl text-sky-600 dark:border-slate-700 dark:bg-slate-800 dark:text-sky-400">
                                 {item.icon}
                             </div>
 
                             {/* Card */}
-                            <div className="flex flex-1 flex-col gap-3 rounded-xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-lg sm:flex-row sm:items-center sm:justify-between dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500/30 dark:hover:shadow-[0_20px_50px_-24px_rgba(99,102,241,0.45)]">
+                            <div className="flex flex-1 flex-col gap-3 rounded-xl border border-sky-100 bg-sky-50 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg sm:flex-row sm:items-center sm:justify-between dark:border-slate-800 dark:bg-slate-900 dark:hover:border-sky-500">
 
                                 {/* Education Details */}
                                 <div className="min-w-0">
@@ -74,7 +74,7 @@ function Education() {
                                 </div>
 
                                 {/* Year */}
-                                <span className="w-fit shrink-0 rounded-full bg-indigo-50 px-3 py-1 text-sm font-semibold text-indigo-600 dark:border dark:border-indigo-500/30 dark:bg-indigo-500/15 dark:text-indigo-300">
+                                <span className="w-fit shrink-0 rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-sm font-semibold text-black dark:border-slate-700 dark:bg-slate-800 dark:text-sky-400">
                                     {item.year}
                                 </span>
 

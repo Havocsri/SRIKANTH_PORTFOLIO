@@ -1,6 +1,6 @@
 import { FaGithub, FaExternalLinkAlt, FaArrowRight } from "react-icons/fa";
-import Lavirs from '../assets/lavirs.png'
-import food from '../assets/food.png'
+import Lavirs from '../assets/lavirs-live.png'
+import food from '../assets/food-live.png'
 
 const projects = [
     {
@@ -33,7 +33,7 @@ const projects = [
 
 function Projects() {
     return (
-        <section id="projects" className="bg-white py-10 transition-colors duration-300 dark:bg-black md:py-10">
+        <section id="projects" className="bg-slate-50 py-10 transition-colors duration-300 dark:bg-black md:py-10">
             <div className="mx-auto max-w-7xl px-6">
 
                 {/* Section Heading */}
@@ -139,14 +139,14 @@ function Projects() {
 
                             {/* Project Image */}
                             <div className={`group relative ${index % 2 !== 0 ? "md:order-1" : ""}`} >
-                                <div className="absolute -bottom-3 -right-3 h-full w-full rounded-2xl bg-slate-600 dark:bg-zinc-800"></div>
+                                <div className="absolute -bottom-3 -right-3 h-full w-full rounded-2xl bg-zinc-400 dark:bg-zinc-800"></div>
 
                                 <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 dark:border-zinc-800 dark:bg-zinc-900">
                                     <img
                                         src={project.image}
                                         alt={project.title}
                                         loading="lazy"
-                                        className="aspect-video w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                        className="aspect-video w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                                     />
                                 </div>
                             </div>

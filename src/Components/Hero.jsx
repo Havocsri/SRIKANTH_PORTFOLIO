@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen overflow-hidden bg-white text-black transition-colors duration-300 dark:bg-black dark:text-white"
+      className="min-h-screen overflow-hidden bg-slate-50 text-black transition-colors duration-300 dark:bg-black dark:text-white"
     >
       <div className="max-w-7xl mx-auto px-6 pt-28 pb-16">
 
@@ -98,7 +98,7 @@ function Hero() {
           <div className="relative max-w-110 w-full mx-auto lg:ml-auto">
 
             {/* Background Shape */}
-            <div className="absolute -top-6 -right-6 w-full h-full bg-blue-300 dark:bg-zinc-900"></div>
+            <div className="absolute -top-6 -right-6 w-full h-full bg-blue-300 dark:bg-zinc-600"></div>
 
             {/* Profile Image */}
             <div className="relative h-108 sm:h-132 overflow-hidden border border-transparent bg-gray-200 dark:border-zinc-800 dark:bg-zinc-900">
@@ -126,7 +126,7 @@ function Hero() {
 
             {/* Side Decoration */}
             <div className="absolute -right-8 top-12 hidden sm:block">
-              <p className="text-xs tracking-[4px] uppercase text-gray-400 [writing-mode:vertical-rl] dark:text-zinc-600">
+              <p className="text-xs tracking-[4px] uppercase text-gray-600 [writing-mode:vertical-rl] dark:text-white">
                 Creative Developer
               </p>
             </div>

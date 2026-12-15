@@ -68,4 +68,28 @@ The portfolio includes a dark mode toggle using Tailwind CSS and React state. Th
 - Hover: `dark:bg-indigo-600`
 
 ### Components
-Dark mode styling is applied across Navbar, Hero, About, Skills, Projects, Certifications, and Footer.
+Dark mode styling is applied across Navbar, Hero, About, Skills, Projects, Certifications,Education,contact,githubActivity and Footer.
+
+## Featured Projects 
+### Lavirs E-Commerce
+A full-stack e-commerce application with authentication, product browsing, cart, favorites, checkout, and order management.
+
+- Technologies: React, Node.js, Express.js, MongoDB, Tailwind CSS
+- Live: https://lavirs-ecommerce.netlify.app/
+- Source: https://github.com/Havocsri/E-Commerce-Web
+
+### Food Recipe Explorer
+A responsive recipe discovery application with search and detailed recipe information.
+
+- Technologies: React, Tailwind CSS, REST API
+- Live: https://lavirs-food-explorer.netlify.app/
+- Source: https://github.com/Havocsri/Food-Recipie-app
+
+## Contact
+- GitHub: https://github.com/Havocsri
+- LinkedIn: https://www.linkedin.com/in/sri-kanth-3b178529a/
+- Email: havocsri4648@gmail.com
+
+## Author
+Srikanth S
+MERN Stack Developer

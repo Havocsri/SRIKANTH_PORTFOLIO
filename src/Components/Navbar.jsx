@@ -38,7 +38,7 @@ function Navbar() {
 
     return (
         <nav
-            className="fixed left-0 top-0 z-50 w-full border-b border-slate-200 bg-white/90 shadow-sm shadow-slate-900/5 backdrop-blur-xl transition-colors duration-300 dark:border-zinc-800 dark:bg-black/90 dark:shadow-black/30"
+            className="fixed left-0 top-0 z-50 w-full border-b border-slate-200 bg-slate-50 shadow-sm shadow-slate-900/5 backdrop-blur-xl transition-colors duration-300 dark:border-zinc-800 dark:bg-black/90 dark:shadow-black/30"
         >
             <div className="mx-auto flex h-19 max-w-7xl items-center justify-between px-6 lg:px-10">
                 <a
