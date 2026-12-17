@@ -12,7 +12,7 @@ function Contact() {
       title: "LinkedIn",
       value: "Connect with me",
       icon: <FaLinkedin />,
-      link: "https://www.linkedin.com/in/sri-kanth-3b178529a/",
+      link: "https://www.linkedin.com/in/sri-kanth05/",
     },
     {
       title: "GitHub",

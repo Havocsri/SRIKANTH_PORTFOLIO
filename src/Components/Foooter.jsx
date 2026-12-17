@@ -38,7 +38,7 @@ function Footer() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/sri-kanth-3b178529a/"
+              href="https://www.linkedin.com/in/sri-kanth05/"
               target="_blank"
               rel="noreferrer"
               className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-600 transition-all duration-300 hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-600 dark:border-zinc-800 dark:text-zinc-400 dark:hover:border-indigo-500/40 dark:hover:bg-zinc-900 dark:hover:text-indigo-400"
