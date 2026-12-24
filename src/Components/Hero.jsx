@@ -3,8 +3,32 @@ import { FaReact, FaNodeJs, } from "react-icons/fa";
 import { SiExpress, SiMongodb, SiTailwindcss, } from "react-icons/si";
 import profile from "../assets/profile.png";
 import resume from '../assets/resume.jpeg';
+import { useEffect, useState } from "react";
+
+const roles = ["MERN Stack Developer", "Frontend Developer", "Full Stack Developer"];
 
 function Hero() {
+  const [roleIndex, setRoleIndex] = useState(0);
+  const [typedRole, setTypedRole] = useState("");
+
+  useEffect(() => {
+    const role = roles[roleIndex];
+    if (typedRole === role) {
+      const timer = setTimeout(() => {
+        setTypedRole("");
+        setRoleIndex((roleIndex + 1) % roles.length);
+      }, 1000);
+
+      return () => clearTimeout(timer);
+    }
+
+    const timer = setTimeout(() => {
+      setTypedRole(role.slice(0, typedRole.length + 1));
+    }, 100);
+
+    return () => clearTimeout(timer);
+  }, [typedRole, roleIndex]);
+
   return (
     <section
       id="home"
@@ -58,7 +82,7 @@ function Hero() {
             <div className="w-20 h-1 bg-blue-600 mt-9 dark:bg-indigo-500"></div>
 
             <h2 className="text-2xl font-semibold mt-7">
-              MERN Stack Developer
+              {typedRole}<span className="animate-pulse">|</span>
             </h2>
 
             <p className="max-w-lg text-gray-600 leading-8 mt-4 text-base sm:text-lg dark:text-zinc-400">

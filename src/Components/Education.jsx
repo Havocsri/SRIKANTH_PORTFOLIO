@@ -7,6 +7,7 @@ const education = [
         institution: "Pollachi Institute of Engineering and Technology",
         year: "2024",
         icon: <FaGraduationCap />,
+        details: ["Built a foundation in computer science and engineering principles", "Studied Java and web technologies like HTML and CSS"],
     },
     {
         id: 2,
@@ -14,6 +15,7 @@ const education = [
         institution: "Government Higher Secondary School, Negamam",
         year: "2020",
         icon: <FaSchool />,
+        details: ["Studied core subjects including Mathematics, Computer Science, and Physics", "Developed problem-solving"],
     },
     {
         id: 3,
@@ -21,6 +23,7 @@ const education = [
         institution: "Government Higher Secondary School, Negamam",
         year: "2018",
         icon: <FaSchool />,
+        details: ["Studied core subjects during secondary education", "Built foundational problem-solving skills"],
     },
 ];
 
@@ -71,6 +74,12 @@ function Education() {
                                     <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-zinc-400">
                                         {item.institution}
                                     </p>
+
+                                    <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-600 dark:text-zinc-300">
+                                        {item.details.map((detail) => (
+                                            <li key={detail}>{detail}</li>
+                                        ))}
+                                    </ul>
                                 </div>
 
                                 {/* Year */}
