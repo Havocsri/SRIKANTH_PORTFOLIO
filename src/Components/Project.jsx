@@ -1,6 +1,7 @@
 import { FaGithub, FaExternalLinkAlt, FaArrowRight } from "react-icons/fa";
 import Lavirs from '../assets/lavirs-live.png'
 import food from '../assets/food-live.png'
+import docuchat from '../assets/docuchat-live.png'
 
 const projects = [
     {
@@ -29,6 +30,20 @@ const projects = [
         liveLink: "https://lavirs-food-explorer.netlify.app/",
         githubLink: "https://github.com/Havocsri/Food-Recipie-app",
     },
+    {
+        id: 3,
+        number: "03",
+        category: "AI DOCUMENT CHAT",
+        title: "DocuChat",
+        subtitle: "AI-Powered PDF Chat Application",
+        description:
+            "Upload and manage PDF documents, then ask questions and get AI-powered answers based on their content.",
+        image: docuchat,
+        technologies: ["React", "Tailwind CSS", "Axios", "React Toastify"],
+        liveLink: "https://docuchat-frontend-bxyc.netlify.app/",
+        githubLink: "https://github.com/Havocsri/DocuChat-Frontend",
+    },
+
 ];
 
 function Projects() {

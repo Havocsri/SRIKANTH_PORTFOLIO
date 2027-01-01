@@ -26,7 +26,7 @@ const certificates = [
     image: intern,
     skills: ["Web Development"],
   },
-{
+  {
     id: 3,
     type: "CERTIFICATION",
     title: "JavaScript Essentials 1",
@@ -36,8 +36,8 @@ const certificates = [
     //duration: "40 Hours",
     image: cisco,
     skills: ["JavaScript"],
-},
- 
+  },
+
 ];
 
 function Certificates() {
@@ -108,13 +108,15 @@ function Certificates() {
                     {certificate.date}
                   </p>
 
-                  {certificate.duration && (
-                  <p className="text-sm text-slate-500 dark:text-zinc-400">
-                    <span className="font-medium text-slate-700 dark:text-zinc-300">
-                      Duration:
-                    </span>{" "}
-                    {certificate.duration}
+                  {certificate.duration ? (
+                    <p className="text-sm text-slate-500 dark:text-zinc-400">
+                      <span className="font-medium text-slate-700 dark:text-zinc-300">
+                        Duration:
+                      </span>{" "}
+                      {certificate.duration}
                     </p>
+                  ) : (
+                    <p aria-hidden="true" className="h-5" />
                   )}
 
                 </div>
@@ -133,7 +135,7 @@ function Certificates() {
 
                 {/* View Certificate */}
                 <a
-                  href={certificate.image}               
+                  href={certificate.image}
                   className="mt-5 inline-flex w-fit items-center gap-2 rounded-lg bg-black px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-sky-700 hover:shadow-lg dark:bg-sky-600 dark:hover:bg-sky-500"
                 >
                   View Certificate
